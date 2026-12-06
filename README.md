@@ -1,2 +1,2 @@
-# prax-Money-Tracker
+# Prax-Money-Tracker
 Personal Finance Management Application
